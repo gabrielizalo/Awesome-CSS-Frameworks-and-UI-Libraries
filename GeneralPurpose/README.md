@@ -449,6 +449,17 @@ and professional look.
 Make websites that look like famous note taking app: Notion. 
 
 
+### [Preline UI](https://github.com/htmlstreamofficial/preline) - [Official Site](https://preline.co/)
+
+[![JS Dependency](https://img.shields.io/badge/JS-yes-blue.svg?style=flat-square&maxAge=5184000)]()
+[![GitHub last commit](https://img.shields.io/github/last-commit/htmlstreamofficial/preline.svg?style=flat-square&maxAge=5184000)]()
+[![GitHub tag](https://img.shields.io/github/tag/htmlstreamofficial/preline.svg?style=flat-square&maxAge=5184000)]()
+[![GitHub stars](https://img.shields.io/github/stars/htmlstreamofficial/preline.svg?style=flat-square&maxAge=5184000)]()
+[![GitHub issues](https://img.shields.io/github/issues/htmlstreamofficial/preline.svg?style=flat-square&maxAge=5184000)]()
+
+Preline UI is an open-source set of prebuilt UI components based on the utility-first Tailwind CSS framework, with headless JavaScript plugins for dropdowns, modals, tabs, selects and datepickers.
+
+
 ### [Primer](https://github.com/primer/css) - [Official Site](https://primer.style/)
 
 [![JS Dependency](https://img.shields.io/badge/JS-no-lightgrey.svg?style=flat-square&maxAge=5184000)]()
